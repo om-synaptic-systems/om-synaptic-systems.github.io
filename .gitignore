@@ -1,0 +1,18 @@
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep only the company graphics directory under img/ tracked
+/docs/
+/img/*
+!/img/omsys_graphics/
+!/img/omsys_graphics/**
+
+# Editor and operating system files
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

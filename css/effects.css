@@ -1,0 +1,59 @@
+/* ============================================================
+   Slide transition effects registry
+   Loaded AFTER component.css so it wins the cascade.
+   Each effect = a matching In + Out keyframe pair.
+   ============================================================ */
+
+/* --- "blank": instant crossfade, no tilt motion --- */
+.show[data-effect-in="blankIn"] .tiltview > *,
+.hide[data-effect-out="blankOut"] .tiltview > * {
+	-webkit-animation: blankIn 0.25s both;
+	animation: blankIn 0.25s both;
+}
+.hide[data-effect-out="blankOut"] .tiltview > * {
+	-webkit-animation-name: blankOut;
+	animation-name: blankOut;
+}
+
+@keyframes blankIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes blankOut {
+	from { opacity: 1; }
+	to { opacity: 0; }
+}
+
+/* For a pure instant cut instead of a fade, uncomment and use:
+   animation-duration: 0.001s; */
+
+/* --- Contact slide sizing (no row/col layout) --- */
+.slides > li:first-child .tiltview {
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+
+.tiltview.contact {
+	text-align: center;
+	/* Reduce the 3D tilt for this slide only.
+	   Base .tiltview is translateY(-50%) rotateX(60deg) rotateZ(35deg);
+	   keep the translateY(-50%) centering, soften the rotations. */
+	-webkit-transform: translateY(-50%) rotateX(20deg) rotateZ(8deg);
+	transform: translateY(-50%) rotateX(20deg) rotateZ(8deg);
+}
+
+.tiltview.contact img {
+	max-width: 40%;
+	margin: 0 auto;
+	display: block;
+}
+
+/* --- Add custom effects below, following the same shape --- */
+/* Example template:
+.show[data-effect-in="yourIn"] .tiltview > * { animation: yourIn 0.8s both; }
+.hide[data-effect-out="yourOut"] .tiltview > * { animation: yourOut 0.8s both; }
+@keyframes yourIn  { from { ... } to { ... } }
+@keyframes yourOut { from { ... } to { ... } }
+*/
+

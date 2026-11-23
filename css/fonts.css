@@ -1,0 +1,70 @@
+/* ==========================================================================
+   fonts.css - icon fonts + icon helper classes
+   --------------------------------------------------------------------------
+   Font files live in:
+       fonts/omsys_fonts/   (omsys.*)
+       fonts/sam_fonts/     (samai.*)
+   and are (re)generated from the source SVGs with:
+       fontforge -script fonts/build_webfont.py
+
+   Internal conventions
+   --------------------
+   * family "omsys"  -> icon codepoint U+E900   class .icon-omsys
+   * family "sam-ai" -> icon codepoint U+E901   class .icon-sam-ai
+
+   Usage:
+       <i class="icon icon-omsys" aria-hidden="true"></i>
+   ========================================================================== */
+
+/* --- omsys icon font ----------------------------------------------------- */
+@font-face {
+	font-family: 'omsys';
+	src: url('../fonts/omsys_fonts/omsys.eot');
+	src: url('../fonts/omsys_fonts/omsys.eot?#iefix') format('embedded-opentype'),
+	     url('../fonts/omsys_fonts/omsys.woff2') format('woff2'),
+	     url('../fonts/omsys_fonts/omsys.woff') format('woff'),
+	     url('../fonts/omsys_fonts/omsys.ttf') format('truetype'),
+	     url('../fonts/omsys_fonts/omsys.svg#omsys-Regular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+}
+
+/* --- sam-ai icon font ---------------------------------------------------- */
+@font-face {
+	font-family: 'sam-ai';
+	src: url('../fonts/sam_fonts/samai.eot');
+	src: url('../fonts/sam_fonts/samai.eot?#iefix') format('embedded-opentype'),
+	     url('../fonts/sam_fonts/samai.woff2') format('woff2'),
+	     url('../fonts/sam_fonts/samai.woff') format('woff'),
+	     url('../fonts/sam_fonts/samai.ttf') format('truetype'),
+	     url('../fonts/sam_fonts/samai.svg#samai-Regular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+}
+
+/* --- shared icon reset --------------------------------------------------- */
+.icon,
+[class^="icon-"],
+[class*=" icon-"] {
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	speak: never;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* --- individual icons ---------------------------------------------------- */
+.icon-omsys::before {
+	font-family: 'omsys';
+	content: "\e900";
+}
+
+.icon-sam-ai::before {
+	font-family: 'sam-ai';
+	content: "\e901";
+}

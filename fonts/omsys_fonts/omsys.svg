@@ -1,0 +1,37 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<!--
+2026-10-4: Created with FontForge (http://fontforge.org)
+-->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<metadata>
+Created by FontForge 20230101 at Sun Oct  4 13:50:41 2026
+ By olga
+Copyright (c) 2026 Olga Moreira. All rights reserved.
+</metadata>
+<defs>
+<font id="omsys-Regular" horiz-adv-x="512" >
+  <font-face 
+    font-family="omsys"
+    font-weight="400"
+    font-stretch="normal"
+    units-per-em="1024"
+    panose-1="2 0 5 3 0 0 0 0 0 0"
+    ascent="960"
+    descent="-64"
+    bbox="51.25 35 972.794 860.593"
+    underline-thickness="51.2"
+    underline-position="-102.4"
+    unicode-range="U+0020-E900"
+  />
+    <missing-glyph />
+    <glyph glyph-name="space" unicode=" " 
+ />
+    <glyph glyph-name="omsys-icon" unicode="&#xe900;" horiz-adv-x="1024" 
+d="M682 359c66 27 144 61 210 141c43 57 77 132 59 180c-34 91 -91 99 -132 124l8 19c43 -18 103 -53 129 -106c33 -72 16 -130 -39 -216c-50 -79 -148 -127 -228 -162zM671 348c66 27 137 79 193 163c23 37 56 115 47 161c-17 87 -52 106 -105 143l7 17
+c43 -18 93 -69 107 -115c8 -29 27 -93 -31 -205c-50 -79 -131 -149 -211 -184zM380 268l4 -19c-203 -38 -274 132 -274 132c-16 35 -33 85 -15 181c23 53 34 80 78 136l11 -14c-33 -34 -56 -85 -70 -122c-12 -33 -11 -138 19 -178c23 -51 102 -143 247 -116zM373 267l3 -19
+c-239 -56 -307 58 -320 126c-13 114 2 154 29 211c26 53 58 91 81 111l10 -13c-33 -34 -77 -98 -89 -136c-13 -44 -27 -75 -14 -173c25 -79 103 -151 300 -107zM352 598c11 19 23 36 17 76c-15 41 -45 73 -81 68c-203 -53 -131 -335 -54 -405c33 -33 91 -93 211 -31
+c29 24 79 60 72 154c-20 96 -82 208 -61 288c14 32 92 85 191 -76c5 49 -18 80 16 148c26 30 41 61 133 23c104 -64 122 -224 62 -347c-62 -114 -127 -141 -196 -180c-122 -42 -172 -129 -126 -272l-27 -9c-26 109 -51 240 141 312l89 49c187 166 131 343 54 416
+c-15 9 -100 47 -120 -46l14 -204c-4 -20 -12 -31 -31 -26c-14 65 -23 131 -80 185c-9 11 -116 83 -96 -31c63 -219 100 -250 26 -365c-7 -17 -144 -149 -273 -28c-127 108 -173 433 59 476c50 5 153 -76 83 -193z" />
+  </font>
+</defs></svg>
