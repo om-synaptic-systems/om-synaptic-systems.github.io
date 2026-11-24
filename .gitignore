@@ -7,6 +7,8 @@ venv/
 # Keep only the company graphics directory under img/ tracked
 /docs/
 /img/*
+/img/slideshow/lens_colors
+!img/slideshow/
 !/img/omsys_graphics/
 !/img/omsys_graphics/**
 
