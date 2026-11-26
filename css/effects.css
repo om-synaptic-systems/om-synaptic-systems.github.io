@@ -28,22 +28,26 @@
 /* For a pure instant cut instead of a fade, uncomment and use:
    animation-duration: 0.001s; */
 
-/* --- Contact slide sizing (no row/col layout) --- */
-.slides > li:first-child .tiltview {
+/* --- Single-graphic slides: a lone centred image, no col/row pair ---
+   Base state is FLAT and full size, so nothing depends on slide order:
+     <div class="tiltview single-graphic">
+   Optional modifiers, composable:
+     .tilt-soft        soften the 3D rotation (accent marks)
+     .graphic-compact  cap the image so it does not dominate the copy */
+.tiltview.single-graphic {
+	text-align: center;
 	-webkit-transform: translateY(-50%);
 	transform: translateY(-50%);
 }
 
-.tiltview.contact {
-	text-align: center;
-	/* Reduce the 3D tilt for this slide only.
-	   Base .tiltview is translateY(-50%) rotateX(60deg) rotateZ(35deg);
-	   keep the translateY(-50%) centering, soften the rotations. */
+/* Base .tiltview is translateY(-50%) rotateX(60deg) rotateZ(35deg);
+   keep the centring, soften the rotations. */
+.tiltview.single-graphic.tilt-soft {
 	-webkit-transform: translateY(-50%) rotateX(20deg) rotateZ(8deg);
 	transform: translateY(-50%) rotateX(20deg) rotateZ(8deg);
 }
 
-.tiltview.contact img {
+.tiltview.single-graphic.graphic-compact img {
 	max-width: 40%;
 	margin: 0 auto;
 	display: block;
