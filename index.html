@@ -130,7 +130,7 @@
 					<h2>Make your systems work for you.</h2>
 					<p>When surface-level fixes are not enough, it is time to understand how the whole system works. OM Synaptic Systems helps organizations find friction in their operations and turn complex challenges into practical improvements.</p>
 				</section>
-				<section class="about-us-section" aria-labelledby="about-us-title">
+				<section class="about-us-section" id="about-us" aria-labelledby="about-us-title">
 					<p class="section-eyebrow">About us</p>
 					<h2 id="about-us-title">About OM Synaptic Systems</h2>
 					<div class="about-us-grid">
@@ -144,7 +144,7 @@
 						</article>
 						<article>
 							<h3>Who we do it for</h3>
-							<p>We work with small and mid-sized organizations, nonprofits, educational institutions and under-resourced teams that need practical AI and integrated digital systems. This includes teams handling complex, knowledge-intensive work such as procurement, compliance, technical documentation, academic research, science outreach and more.</p>
+							<p>We work with small and mid-sized organizations, nonprofits, educational institutions, research and space-science institutions, and under-resourced teams that need practical AI and integrated digital systems. This includes teams handling complex, knowledge-intensive work such as procurement, compliance, technical documentation, academic research, science outreach and more.</p>
 						</article>
 						<article>
 							<h3>Why we do it</h3>
@@ -152,7 +152,7 @@
 						</article>
 					</div>
 				</section>
-				<section class="services-section" aria-labelledby="services-title">
+				<section class="services-section" id="services" aria-labelledby="services-title">
 					<p class="section-eyebrow">Our Services</p>
 					<h2 id="services-title">How we help</h2>
 					<div class="service-grid">
@@ -170,7 +170,7 @@
 						</article>
 					</div>
 				</section>
-				<section class="approach-section">
+				<section class="approach-section" id="approach">
 					<p class="section-eyebrow">Our approach</p>
 					<h2>Start with how work really happens.</h2>
 					<p>Every organization has its own mix of people, processes, and technology. We begin by listening and looking closely at the current state. Together, we identify the most useful next steps, make improvements in manageable stages, and learn from the results.</p>
@@ -189,13 +189,43 @@
 					<h3>Putting the framework to work</h3>
 					<p>We apply these lenses in systems reviews, practical workshops, and focused pilots. The result is a clearer view of risks and opportunities, with actionable next steps grounded in evidence and human oversight.</p>
 					<p>Our open science commitment guides us to share methods and learning where appropriate, and to build systems that people can understand and question.</p>
-					<p><strong>Current status:</strong> We are laying solid foundations to provide innovative and accurate solutions, building and benchmarking our epistemological rigor and ethical concern detection and analysis systems. For now, we offer Play-by-Hear engagements. To determine whether an engagement is feasible for your organization, we begin with a one-hour consultation. We expect to be running at full speed by May 2027.</p>
+				</section>
+				<section class="rd-section" id="rd-initiatives" aria-labelledby="rd-title">
+					<p class="section-eyebrow">Our Research &amp; Development Initiatives</p>
+					<h2 id="rd-title">Proof-Of-Concepts</h2>
+					<p class="framework-intro"><strong>Current status:</strong> We are laying solid foundations to provide innovative and accurate solutions, building and benchmarking our epistemological rigor and ethical concern detection and analysis systems. For now, we offer Play-by-Hear engagements. To determine whether an engagement is feasible for your organization, we begin with a one-hour consultation. We expect to be running at full speed by May 2027.</p>
+					<p>Sam AI is our internal research platform, developed by our founder, <a href="https://omoreira.github.io/" target="_blank" rel="noopener noreferrer">Olga Moreira, PhD</a>. It is not a product: it is the modular environment in which the components below are built, integrated, and tested together. The units of work we benchmark, publish, and open-source are its individual modules and systems.</p>
+					<div class="lens-grid">
+						<article>
+							<h3>Epistemic rigor</h3>
+							<p>Systems that examine reasoning and evidence rather than accepting fluent output at face value. Instead of treating statements as settled facts, they distinguish evidence-supported statements, with their limitations stated, from logical fallacies, misconceptions, and unsupported assertions. This work is at proof-of-concept stage.</p>
+						</article>
+						<article>
+							<h3>Neurotag systems</h3>
+							<p>Research into memory and retrieval that records how an item should be treated in a given context, not only what it is about &mdash; aiming at recall that is context-aware, traceable, and able to damp down unreliable associations rather than repeat them.</p>
+						</article>
+						<article>
+							<h3>DPO and periodic training</h3>
+							<p>Investigating whether preference-based training on evaluated reasoning traces can make a model favour well-evidenced reasoning over plausible-sounding alternatives, and whether that improvement can be sustained through scheduled training cycles instead of one-off tuning.</p>
+						</article>
+						<article>
+							<h3>Ethical concern detection</h3>
+							<p>Systems that surface potential ethical concerns for human review rather than deciding on the user's behalf &mdash; helping teams see where a proposed change, decision, or use of AI may affect people, accountability, privacy, or fairness before it is implemented. This work is at proof-of-concept stage.</p>
+						</article>
+					</div>
+					<h3>Other projects</h3>
+					<p>Alongside this core work, we are developing <strong>ClauseScope</strong>, a separate, non-core proof-of-concept. It is an extraction pipeline for contracts and tenders that turns document text into a structured, reviewable set of requirements and obligations, with every extracted item traceable to the clause it came from and duplicate or overlapping obligations consolidated.</p>
+					<h3>How these systems are built</h3>
+					<p>All of our proof-of-concept work shares the same design commitments. Systems run on local models and/or decentralized, distributed LLM systems, rather than depending on a single central provider. Users retain ownership of their data. Every system is designed for auditability, so its outputs and reasoning can be examined and questioned rather than taken on trust. And the user remains the decision-maker: these systems inform and support judgement, they do not replace it or decide on the user's behalf.</p>
+					<h3>What comes next</h3>
+					<p>We are seeking funding to benchmark these modules, publish the results, and release open-source versions of them so that others can examine, reproduce, and build on the work. Benchmarking means careful baselines, meaningful evaluation metrics, and repeatable tests across the tasks each module is meant to support &mdash; including where they fall short.</p>
+					<p>We welcome collaborations with researchers, institutions, and practitioners, as well as sponsors and investors who share an interest in evidence-based, privacy-respecting AI systems. If that sounds like you, we would be glad to talk.</p>
 				</section>
 				<section class="contact-section" id="contact-content">
 					<p class="section-eyebrow">Contact us</p>
 					<h2>Let's make the next step clearer.</h2>
 					<div class="contact-details">
-						<p>We'd be glad to hear from you.</p>
+						<p>We'd be glad to hear from you. We welcome enquiries about collaborations, sponsorship, and investment.</p>
 						<address class="contact-address">
 							<strong>OM Synaptic Systems Inc.</strong><br />
 							6863 Lundy's Lane, Unit B<br />
@@ -214,7 +244,12 @@
 			</button>
 			<nav class="footer-menu" id="footer-menu" aria-label="Page navigation" hidden>
 				<a href="#slideshow">Home</a>
-				<a href="#main-content">About</a>
+				<a href="#about-us">About us</a>
+				<a href="#services">Our Services</a>
+				<a href="#approach">Our Approach</a>
+				<a href="#five-lens">Our Systems Analysis Framework</a>
+				<a href="#rd-initiatives">Research &amp; Development</a>
+				<a href="#contact-content">Contact</a>
 				<button class="menu-credits" type="button">Copyright &amp; Credits</button>
 			</nav>
 			<p class="footer-copyright">&copy; <span id="copyright-year"></span> OM Synaptic Systems Inc.</p>

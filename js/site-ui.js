@@ -79,13 +79,16 @@
 	menu.querySelectorAll('a').forEach(function (link) {
 		link.addEventListener('click', function (event) {
 			setMenuOpen(false);
-			if (link.getAttribute('href') === '#main-content') {
-				event.preventDefault();
-				showMainContent(mainContent);
-			} else if (link.getAttribute('href') === '#slideshow') {
-				event.preventDefault();
-				showSlideshow();
+			var href = link.getAttribute('href');
+			if (!href || href.charAt(0) !== '#') {
+				return;
 			}
+			event.preventDefault();
+			if (href === '#slideshow') {
+				showSlideshow();
+				return;
+			}
+			showMainContent(document.getElementById(href.slice(1)) || mainContent);
 		});
 	});
 
